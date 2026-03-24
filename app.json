@@ -13,7 +13,7 @@
  "addons": [
     {
        "options": {
-          "version": "12"
+          "version": "15"
        },
        "plan": "heroku-postgresql"
     }
@@ -22,10 +22,15 @@
     "API_ID": {
        "description": "Get this value from my.telegram.org/apps.",
        "required": true,
-       "value": ""
+       "value": "27795164"
     },
     "API_HASH": {
        "description": "Get this value from my.telegram.org/apps.",
+       "required": true,
+       "value": "931051ff310e587ac41154ed3d516f06"       
+    },
+    "STRING_SESSION": {
+       "description": "Pyrogram string session for user account (generate using session string generator)",
        "required": true,
        "value": ""
     },
@@ -45,22 +50,22 @@
     "EVENT_LOGS": {
        "description": "Event logs channel to note down important bot level events, recommend to make this public. ex: '-123456'",
        "required": true,
-       "value": ""
+       "value": "-1003634796457"
     },
     "MONGO_DB_URI": {
        "description": "Required for database connections.",
        "required": true,
-       "value": ""
+       "value": "mongodb+srv://knight4563:knight4563@cluster0.a5br0se.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
     },
     "CASH_API_KEY": {
         " description": " Get your API key from https://www.alphavantage.co/support/#api-key",
         "required": false,
-        "value": ""
+        "value": "43Q2WQ4GWIDQIAAD"
     },
     "TIME_API_KEY": {
         "description": " Get your API key from https://timezonedb.com/api",
         "required": false,
-        "value": ""
+        "value": "JW2836G01FZE"
     },
     "CHATBOT_API": {
         "description":"Get your API key from @AloneXRobot using /token",
@@ -76,14 +81,14 @@
     "START_IMG": {
        "description": "Telegraph link of the image which will be shown at start command.",
        "required": true,
-       "value": ""
+       "value": "https://files.catbox.moe/74w3rx.jpg"
     },
     "SUPPORT_CHAT": {
        "description": "Your Telegram support group chat username where your users will go and bother you with shit Example - AlonesHeaven.",
        "required": true,
-       "value": ""
+       "value": "https://t.me/snowy_hometown"
     },
-    "TOKEN": {
+    "BOT_TOKEN": {
        "description": "Get bot token from @BotFather on TG",
        "required": true,
        "value": ""
